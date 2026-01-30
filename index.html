@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+    />
+    <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section class="home">
+      <div class="container">
+        <div class="header">
+          <a href="https://www.stijoy.com/">StiJoy.com</a>
+          <button class="btn-header">Новини</button>
+        </div>
+        <div class="home-center">
+          <div class="home-center-text text-cente box">
+            <p id="myText">
+              Ми в процесі відновлення, <br />
+              і наш мобільний додаток вже <br />
+              доступний для відкритого тестування!
+            </p>
+          </div>
+          <div class="home-center-phone">
+            <img
+            id="myImage"
+            src="assets/20240428_204019.avif"
+            style="height: 600px; width: 600px"
+            alt=""
+            />
+          </div>
+        </div>
+        <h3
+        style="
+            text-align: center;
+            color: #ffffff;
+            font-family: &quot;Inter&quot;, sans-serif;
+            font-size: 23px;
+            font-weight: 800;
+            "
+          class="rtr"
+          >
+          Завантажте прямо зараз
+        </h3>
+        <div class="store-buttons">
+          <a
+          href="https://play.google.com/store/apps/details?id=com.stijoy_studio.stijoy_app&hl"
+          class="store-btn"
+          >
+          <img src="assets/pngwing.com (1).png" alt="Google Play" />
+        </a>
+        <a
+        href="https://testflight.apple.com/join/AMXN6FRX"
+        class="store-btn"
+        >
+        <img src="assets/pngwing.com.png" alt="App Store" />
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section-cards">
+  <div class="container text-center text-white mt-5">
+    <h1 class="text-uppercase mb-3 vsv" id="timerText">
+      Встигни взяти участь!!
+    </h1>
+    
+    <div class="row justify-content-center g-3 mb-4">
+      <div class="col-6 col-sm-2">
+        <div class="time-box seconds">
+          <span id="days">00</span>
+          <small>днів</small>
+        </div>
+      </div>
+      
+      <div class="col-6 col-sm-2">
+        <div class="time-box seconds">
+          <span id="hours">00</span>
+          <small>год</small>
+        </div>
+      </div>
+      
+      <div class="col-6 col-sm-2">
+        <div class="time-box seconds">
+          <span id="minutes">00</span>
+          <small>хв</small>
+        </div>
+      </div>
+      
+      <div class="col-6 col-sm-2">
+        <div class="time-box seconds pulse">
+          <span id="seconds">00</span>
+          <small>сек</small>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="container cards-container">
+    <div class="step-card">
+      <div class="step-number">1</div>
+      <img
+      src="assets/ipad.avif"
+      style="width: 240px; height: 238px"
+      alt="iPad"
+      class="step-image"
+      />
+      <div class="step-text">
+        <h3>iPad</h3>
+        <p>
+          Намалюй власний стікерпак сам або за допомоги нейронки на одну з
+          тематик (Український гумор або Halloween) і завантаж у наш додаток
+        </p>
+      </div>
+    </div>
+    
+    <div class="step-card">
+      <div class="step-number">2</div>
+      <img
+      src="assets/iphone.avif"
+      style="width: 130px; height: 258px"
+      alt="Чохол"
+      class="step-image"
+      />
+      <div class="step-text">
+        <h3>Чохол із принтом</h3>
+        <p>
+          Зніміть відео огляд нашого мобільного додатку та опублікуйте у
+          свій акаунт TikTok або YouTube
+        </p>
+      </div>
+    </div>
+    
+    <div class="step-card">
+      <div class="step-number">3</div>
+      <img
+      src="assets/stickers.avif"
+      style="width: 220px; height: 215px"
+      alt="Наліпки"
+      class="step-image"
+      />
+      <div class="step-text">
+        <h3>Наліпки</h3>
+        <p>
+          Підпишіться на наш офіційний YouTube канал і на Instagram акаунт
+          засновника StiJoy
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="instruction">
+  <div class="container">
+    <h3 >Як користуватись додатком Stijoy</h3>
+    <div class="step"><p>Крок 1</p></div>
+    <div class="text-and-img">
+      <div class="text-on-instruct">
+        <p>
+          У верхній частині екрану натисніть <br />
+          на пошук, щоб ввести назву <br />
+          бажаного стікерпака!
+        </p>
+      </div>
+      <div class="img-on-instruct">
+        <img class="imagener" src="assets/find.avif" alt="" />
+      </div>
+    </div>
+    
+    <div class="step rigg"><p>Крок 2</p></div>
+    <div class="text-and-img">
+      <div class="img-on-instruct">
+        <img class="imagener2" src="assets/scroll_phone.avif" alt="" />
+      </div>
+      <div class="text-on-instruct">
+        <p>
+          На початковому екрані ви бачите пошук за назвою та набір
+          стікерпаків, відсортованих за популярністю та нові. Проведіть
+          пальцем по екрану, щоб відобразилися категорії стікерів і пошук
+          необхідних вам стікерпаків стане ще зручніше!
+        </p>
+      </div>
+    </div>
+    
+    <div class="step"><p>Крок 3</p></div>
+    <div class="text-and-img">
+      <div class="text-on-instruct">
+        <p>
+          Крок 3 Оберіть категорію стікерпаків, яка вас цікавить, і вам буде
+          показано список стікерпаків за обраною тематикою !
+        </p>
+      </div>
+      <div class="img-on-instruct">
+        <img class="imagener3" src="assets/category.avif" alt="" />
+      </div>
+    </div>
+    
+    <div class="step rigg"><p>Крок 4</p></div>
+    <div class="text-and-img">
+      <div class="img-on-instruct">
+        <img class="imagener4" src="assets/click_phone.avif" alt="" />
+      </div>
+      <div class="text-on-instruct">
+        <p>
+          Натисніть на будь-який стікерпак у списку, і відкриється вікно з
+          повною інформацією про цей стікерпак, та його стікери.
+        </p>
+      </div>
+    </div>
+    
+    <div class="step"><p>Крок 5</p></div>
+    <div class="text-and-img">
+      <div class="text-on-instruct">
+        <p>
+          У вікні інформації про стікерпак ви можете обрати одну з трьох
+          кнопок (Viber, Telegram, Odnoklassniki), щоб додати його до свого
+          облікового запису.
+        </p>
+      </div>
+      <div class="img-on-instruct">
+        <img class="imagener5" src="assets/add_social.avif" alt="" />
+      </div>
+    </div>
+    
+    <div class="step rigg"><p>Крок 6</p></div>
+    <div class="text-and-img">
+      <div class="img-on-instruct">
+        <img class="imagener6" src="assets/click_sticker.avif" alt="" />
+      </div>
+      <div class="text-on-instruct">
+        <p>
+          Клацніть на будь-який стікер із цього набору, щоб переглянути його
+          у повноекранному режимі.
+        </p>
+      </div>
+    </div>
+    
+    <div class="step"><p>Крок 7</p></div>
+    <div class="text-and-img">
+      <div class="text-on-instruct">
+        <p>
+          У режимі попереднього перегляду стікера ви можете завантажити його
+          на свій пристрій.
+        </p>
+      </div>
+      <div class="img-on-instruct">
+        <img class="imagener7" src="assets/download_phone.avif" alt="" />
+      </div>
+    </div>
+    
+    <div class="step rigg"><p>Крок 8</p></div>
+    <div class="text-and-img">
+      <div class="img-on-instruct">
+        <img class="imagener8" src="assets/info_phone.avif" alt="" />
+      </div>
+      <div class="text-on-instruct">
+        <p>
+          У вікні з інформацією про стікерпак натисніть на значок трьох
+          крапок у верхньому правому куті, щоб надіслати скаргу на стікерпак
+          у разі виявлення порушень.
+        </p>
+      </div>
+    </div>
+    
+    <div class="step"><p>Крок 9</p></div>
+    <div class="text-and-img">
+      <div class="text-on-instruct">
+        <p>
+          У формі для подання жалоби ви зможете вказати причину і детально
+          описати суть порушення.
+        </p>
+      </div>
+      <div class="img-on-instruct">
+        <img class="imagener9" src="assets/form_phone.avif" alt="" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollTrigger.min.js"></script>
+<script src="animation.js"></script>
+<script src="timer.js"></script>
+<script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+crossorigin="anonymous"
+></script>
+</body>
+ <footer>
+    <div class="footer">
+      <ul>
+        <li>
+          <a href="https://www.stijoy.com/accountdeleting">Видалити акаунт</a>
+        </li>
+        <li><a href="https://www.stijoy.com/pomosh">Допомога</a></li>
+        <li><a href="https://www.stijoy.com/about-7">Про нас</a></li>
+      </ul>
+
+      <ul>
+        <li>
+          <a href="https://www.stijoy.com/privacypolicy"
+            >Політика конфіденційності</a
+          >
+        </li>
+        <li>
+          <a href="https://www.stijoy.com/offer">Публічна угода (ОФЕРТА)</a>
+        </li>
+        <li>
+          <a href="https://www.stijoy.com/childsafetystandards"
+            >Стандарти безпеки дітей</a
+          >
+        </li>
+      </ul>
+
+      <ul>
+        <li>
+          <a href="https://www.stijoy.com/childsafetystandards"
+            >Договір з авторського права</a
+          >
+        </li>
+        <li><a href="">stijoy.studio@gmail.com</a></li>
+      </ul>
+    </div>
+  </footer>
+</html>
